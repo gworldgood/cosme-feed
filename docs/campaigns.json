@@ -1,6 +1,6 @@
 [
   {
-    "id": "202a0aa9-a2fd-4e9a-9164-014f84e43b54",
+    "id": "e46c5386-70da-4197-be2a-856bb1c44092",
     "brand": "資生堂",
     "title": "資生堂：【発売】【新作】【2026年12月発売】パフェ新商品まとめ！ジョナサン・ガスト・ココス・デニーズ・資生堂パーラーの5ブランド - えん食べ [グルメニュース]",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9MUktiWWV0XzBWc003VVdQREJGUllHU2pfZnVBYTIzX3JmOEJxZzAyMmUwcV",
@@ -11,7 +11,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "bcf103e7-772d-4c1f-b6c9-adf871a5090d",
+    "id": "a1e6ad6e-e312-4cc8-8fc2-2400dde23b47",
     "brand": "カネボウ",
     "title": "カネボウ：【新作】カネボウ（KANEBO）新作コスメ【2027春夏】 - ELLE",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE8zbjh6MzREeS1vTFRZZ3BneDlYNDV5U0FOam5jZUVUTEhDYVJRVlJLbUdpan",
@@ -22,7 +22,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "32e954df-2935-4c35-aab1-d2a09789e327",
+    "id": "c4c2895d-6b8e-4ffb-886b-5861a9319b82",
     "brand": "資生堂",
     "title": "資生堂：【新作】写真1/10｜資生堂パーラー「紅茶と果実」の新作焼き菓子、“アールグレイ×ラズベリー”香るラングドシャサンドなど - ファッションプレス",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rT1I1cDNScG1oeUhvMnJMQU00WS1qUkpOcU1CM1BTZkQ1QVMyOEozVnEwM0",
@@ -33,18 +33,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "266bb891-aac5-4deb-9291-2112865462e9",
-    "brand": "資生堂",
-    "title": "資生堂：【限定】資生堂の限定ビスケット缶を購入→ふたを開けると……「ネットに騙されるとこだった」 驚きの中身に「今度買います！」（ねとらぼ） - Yahoo!ニュース",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBuQnJ5S3NybjZTcGNKS0hjalJfUG5NbU9HUnhOVWdCdHJJWWlJUjFKRldqZ2",
-    "publishedAt": "2026-12-08T02:55:00.000Z",
-    "category": "スキンケア",
-    "sourceType": "website",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuQnJ5S3NybjZTcGNKS0hjalJfUG5NbU9HUnhOVWdCdHJJWWlJUjFKRldqZ2oxSFN6dGtaM1FVQ0JLZkZoMTNaYXpEdDV5OF9Way1aVDZBNFpDYjJxVUp6WEhtclp5Z1RyVnlybDZJSzNRUnpKOEdFZUVZR2xRQzA?oc=5",
-    "thumbnailURL": null
-  },
-  {
-    "id": "1591c233-24b7-435b-8602-75a69c5af514",
+    "id": "b13be768-8b60-49c3-a919-39690f360855",
     "brand": "資生堂",
     "title": "資生堂：【限定】資生堂の限定ビスケット缶を購入→ふたを開けると……「ネットに騙されるとこだった」 驚きの中身に「今度買います！」 (ねとらぼ) - Yahoo!ニュース",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNT00ybHd3VFB6OUhWSzJVT0d2eU1nUE00czA2c1hHVFU0REpreDhZY05QaW",
@@ -55,7 +44,18 @@
     "thumbnailURL": null
   },
   {
-    "id": "92ab8759-21d7-48da-838f-4446db5488a7",
+    "id": "a23912d2-4346-419d-bd78-98c75e973ab1",
+    "brand": "資生堂",
+    "title": "資生堂：【新作】資生堂パーラー「紅茶と果実」の新作焼き菓子、“アールグレイ×ラズベリー”香るラングドシャサンドなど - 千葉テレビ放送",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qbFE0Q3ZaNE9ycTIwakhhZFZOcnVXNW1velpXR1pDRDBZT2pyMG1fM21VUG",
+    "publishedAt": "2026-12-07T06:04:37.000Z",
+    "category": "スキンケア",
+    "sourceType": "website",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qbFE0Q3ZaNE9ycTIwakhhZFZOcnVXNW1velpXR1pDRDBZT2pyMG1fM21VUGJTVFhOZ1Ywc2xTa2FWWHJBTzZ3RVM0aU1ocnVPd09nV1ZTNDQyNGFOMktr?oc=5",
+    "thumbnailURL": null
+  },
+  {
+    "id": "7cda6997-52f3-4d80-b05a-b6670304366f",
     "brand": "資生堂",
     "title": "資生堂：【新作】資生堂パーラー「紅茶と果実」の新作焼き菓子、“アールグレイ×ラズベリー”香るラングドシャサンドなど - au Webポータル",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5hem5hQlZLd1pKb0RsTlozUnZkSTJvcWZqT05KS24zTFp1Q2FpUFFCM3M0Zz",
@@ -66,7 +66,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "075078f8-32ec-4452-9131-5e11fe0c359f",
+    "id": "7df4147f-5768-40aa-b4f9-cd13fe4ed8ee",
     "brand": "資生堂",
     "title": "資生堂：【新作】写真3/10｜資生堂パーラー「紅茶と果実」の新作焼き菓子、“アールグレイ×ラズベリー”香るラングドシャサンドなど - ファッションプレス",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ybjJ4RWlhZ3NGdUQ4VUh2N1lhT0d2VXNOdkhJZTYwa2pzZkpNSzlxX1JfYm",
@@ -77,7 +77,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "1233fc64-27f4-45d4-ba90-4ee21b0ae310",
+    "id": "09c28404-9f76-40c6-ad50-69d125af3a09",
     "brand": "資生堂",
     "title": "資生堂：【新作】写真7/10｜資生堂パーラー「紅茶と果実」の新作焼き菓子、“アールグレイ×ラズベリー”香るラングドシャサンドなど - ファッションプレス",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1OVNvaGVaNjRSV3o4bFdjNzJFNWVDcWhnS0JWb2xWWWFqUHVycFNWWnVxdU",
@@ -88,7 +88,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "1e638dae-02cb-4f5f-8313-3dc904ffb9af",
+    "id": "4ce3f9e3-cfad-45ae-ab8b-82dd3670b6ce",
     "brand": "資生堂",
     "title": "資生堂：【新作】資生堂パーラー「紅茶と果実」の新作焼き菓子、“アールグレイ×ラズベリー”香るラングドシャサンドなど - ファッションプレス",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSYVNWU2dTdDRYaElIRFpEMVN0Q3ZVdHNtdUd5NVhiNTMtTkIzcUZfaS0wY1",
@@ -99,7 +99,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "f23f3328-a944-4172-9102-d4320a4fe905",
+    "id": "c3114bfe-bc31-4e64-953f-6ccb14ce91ed",
     "brand": "資生堂",
     "title": "資生堂：【発売】【新作】資生堂パーラーの新作「東京ティー＆フルーツ」！白猫が案内する優雅なティータイムを彩る焼き菓子が発売 - 千葉テレビ放送株式会社",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE96SkphWlJGVTNicF9CendPcmp0V3U4d0llT0h4M3pob2tOaFVsLTBGOHBRRl",
@@ -110,7 +110,18 @@
     "thumbnailURL": null
   },
   {
-    "id": "d3d9295b-ab10-4c0f-a245-bae047cd63be",
+    "id": "e11ac583-5700-45c9-befe-1462adcc995a",
+    "brand": "資生堂",
+    "title": "資生堂：【発売】【新作】資生堂パーラーの新作「東京ティー＆フルーツ」！白猫が案内する優雅なティータイムを彩る焼き菓子が発売 - ｄメニューニュース",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBxaUZKX2Z5Z0NWYVlYNWJSbzhFQUZ2ajZDVkl0QUcwQW1LLWFabUx1andTYX",
+    "publishedAt": "2026-12-07T02:30:00.000Z",
+    "category": "スキンケア",
+    "sourceType": "website",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxaUZKX2Z5Z0NWYVlYNWJSbzhFQUZ2ajZDVkl0QUcwQW1LLWFabUx1andTYXAwU1RjRW5nOGVaTU1oUmh2SmRxZlc2RlZualdubmd5Nmk2djJ2Y0lUSXU3UUMxR0xBekpfOTY0MGp3MElCT2NPcnQ40gF8QVVfeXFMTkZfV1VYQkl3eWZyZ0p5Z2NYTDdlWXZkc0pUY1F2SW5UZUszdkx4MWhJWTJaSHNqWFNhQ19vaDI0TVNhQzh1MzVOWEZwTEVxZjFDc2pIYkx3X1JPU0JsV0F0bXNyUWR4Wm8xRXl3VDVQbHB2SzUyVmV0bkpzMA?oc=5",
+    "thumbnailURL": null
+  },
+  {
+    "id": "30d074b2-67fb-48f3-9c61-b9423289c515",
     "brand": "資生堂",
     "title": "資生堂：【発売】【限定】【資生堂パーラー】紅茶と果実が誘う、東京のティータイム～新シリーズ 「東京ティー＆フルーツ」 誕生！2026年12月17日（木）店舗限定発売 -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1YRWFVdl9TaWZzVFlqTDRQbkVaeXhVMkVtbW1CSVN6TzREWDhydzYySXFqUU",
@@ -121,7 +132,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "cb243d1d-8c62-4b58-adc2-ff637a936b66",
+    "id": "5c347bfa-a556-4b62-9b7b-8b7ffea9259c",
     "brand": "カネボウ",
     "title": "カネボウ：【限定】カネボウの人気美容液洗顔に「モコモコひつじ」限定パケ、濃密“弾み泡”でうるおい肌へ - 千葉テレビ放送株式会社",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE00RmhMenBka2Y4MUh6U0xibUVyRXhaTVlQeUJfMWM1SVFhYTJ4Sklza0FCSG",
@@ -132,7 +143,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "cf3588e6-67a4-4c8e-ab66-6ffb52345930",
+    "id": "439e2d4a-f3fa-485d-9ba6-ec1e2cc14191",
     "brand": "カネボウ",
     "title": "カネボウ：【限定】カネボウの人気美容液洗顔に「モコモコひつじ」限定パケ、濃密“弾み泡”でうるおい肌へ - au Webポータル",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBJZHpUbG9wb0hVaFZsZFhFemNOZVFiQnFzdHZaN1VhbHpJNnQya284aW8ycm",
@@ -143,7 +154,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "33a27a32-e883-46cb-8745-c159107432b7",
+    "id": "2de7ad40-d1af-4f4c-ab95-c674de2e0230",
     "brand": "カネボウ",
     "title": "カネボウ：【限定】カネボウの人気美容液洗顔に「モコモコひつじ」限定パケ、濃密“弾み泡”でうるおい肌へ - ファッションプレス",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mUlg5eGxCNUxvSElmeDluaFhrS1RHUGg3WVZIMGhPUDdYQmMwUVFfR2JQU3",
@@ -154,7 +165,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "0c839c04-9996-4145-9d48-1f890859aeae",
+    "id": "613d61bd-b442-4942-bdd0-44e46bf30c03",
     "brand": "カネボウ",
     "title": "カネボウ：【新作】カネボウ27年春コスメ、上質ツヤリップに新色“陽だまりレッドコーラル”＆立体感叶うリップハイライター - ファッションプレス",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yLWJ2X281bXE2MWFzazQ1SklVRnZIZFlNV0pNdHlSN2U1WWJhbkRDS3JQOV",
@@ -165,7 +176,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "d4151e76-8c7e-470a-9046-858a84dba7b5",
+    "id": "2e9c2b93-2b94-4278-92e6-1f6d4790b3b6",
     "brand": "カネボウ",
     "title": "カネボウ27年春ベースメイク“動く塗膜”で崩れにくい新ファンデーション、厚塗り感のないハイカバー - ファッションプレス",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUVmZfRmZNeHFuY09ySDJETEQ5c3hqSkFPZW91STI2QUR2LU9JSHladnVJVj",
@@ -176,7 +187,29 @@
     "thumbnailURL": null
   },
   {
-    "id": "a2d57674-7f35-4c35-b451-e1deaeb8c7b6",
+    "id": "e8cf9b24-2c5c-47fb-af34-233fa28e6071",
+    "brand": "KOSÉ",
+    "title": "KOSÉ：【限定】10周年を迎える【ONE BY KOSÉ】から人気の導入美容液がお得に買えるスペシャルな限定キットが！ - LEE",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE92WlVTXzFMUnBOWklQT2JKclpCSkdMMEU5MWpfeHM4OEs1OGtIeWkzMGpEWU",
+    "publishedAt": "2026-11-30T22:52:39.000Z",
+    "category": "スキンケア",
+    "sourceType": "website",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92WlVTXzFMUnBOWklQT2JKclpCSkdMMEU5MWpfeHM4OEs1OGtIeWkzMGpEWU9CanJ2MDlqRGNfTkNfcnJCLTBYVy1UeGNEdw?oc=5",
+    "thumbnailURL": null
+  },
+  {
+    "id": "d5771e33-2e47-454c-8db8-3534c9256d41",
+    "brand": "資生堂",
+    "title": "資生堂：【限定】【資生堂パーラー サロン・ド・カフェ ラゾーナ川崎店)】2026年の締めくくりを彩る、12月限定メニューを展開！ - フーズチャネル",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PUDNGNnY2ckoxRTVsSFJpRk1rdG9YUXBDWUhNdEZ3ZEltYVJLMXE2cXhhaj",
+    "publishedAt": "2026-11-28T11:14:47.000Z",
+    "category": "スキンケア",
+    "sourceType": "website",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PUDNGNnY2ckoxRTVsSFJpRk1rdG9YUXBDWUhNdEZ3ZEltYVJLMXE2cXhhajNITHpCWENRaWJXTWlVS3RYUVh6TWlGSVVsQjdEX0FpVVln?oc=5",
+    "thumbnailURL": null
+  },
+  {
+    "id": "92748dae-f9be-4bf9-a0f8-0ff2888c493a",
     "brand": "資生堂",
     "title": "資生堂：【限定】【資生堂パーラー サロン・ド・カフェ ラゾーナ川崎店)】2026年の締めくくりを彩る、12月限定メニューを展開！ -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBwdkRPamFmck9xeDdERjNHMVVWYk0ySTdvY1pCd1lkZFVsYnFCcGhvaEREV0",
@@ -187,7 +220,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "6a72c2cf-3e34-44e7-89ad-9dba5bea35c9",
+    "id": "53306f07-cee4-40a0-8f78-18ce08737b57",
     "brand": "資生堂",
     "title": "資生堂：【限定】資生堂パーラーの限定パフェに注目♡旬の苺2種とクリスマススイーツがラゾーナ川崎店に登場 - ｄメニューニュース",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBvVm5wRXRRTXhEMGNOWVlFUTRpdDRxNHNuakJIMWotQWJIM1I3NklZV29xcG",
@@ -198,7 +231,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "8e6b7b66-9aed-4d81-bfdc-d584521b5cb2",
+    "id": "735f01b0-4cb1-438b-a0d5-aaaf719a5590",
     "brand": "資生堂",
     "title": "資生堂：【限定】苺2種のパフェとクリスマスセットが揃う！資生堂パーラー サロン・ド・カフェ ラゾーナ川崎店 12月限定メニュー - Dtimes",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE50NEJhSFFJeDNrckljMmVISzhCQkVvMEFhN2FBeWpxSkNNdlVQUkxWNk8ydn",
@@ -209,7 +242,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "5c54f425-975a-4548-b2c0-0ebf427ba97b",
+    "id": "4c34e19c-1262-4861-bcc2-f21c619914fb",
     "brand": "カネボウ",
     "title": "カネボウ：【発売】「ミラノコレクション ２０２７」が明日発売開始！カネボウ化粧品90周年を記念した、スワロフスキー®・クリスタル付のフェースアップパウダーと、同時発売のドレスアップクリーム！ -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFB3SHNyQWwzRG1VMlRMdjlsVGNsbTFnbzRqekZZNXVfNjRrVjN6Z2NNMVdvdD",
@@ -220,7 +253,29 @@
     "thumbnailURL": null
   },
   {
-    "id": "188f7532-39fc-490d-ab1a-0d3bba32e0bc",
+    "id": "92255457-91fe-4719-9d1e-135c659cbf9b",
+    "brand": "資生堂",
+    "title": "資生堂：【限定】【資生堂パーラー 支店レストラン】冬の恵みで体も心も温まる、12月限定メニューを展開！ - フーズチャネル",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuT1BZMTJFOW5NQzdENFJYMHBBYjNpNUMtRW9WeWw3eFZvSklnUmE5Y3lQNj",
+    "publishedAt": "2026-11-26T19:47:45.000Z",
+    "category": "スキンケア",
+    "sourceType": "website",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuT1BZMTJFOW5NQzdENFJYMHBBYjNpNUMtRW9WeWw3eFZvSklnUmE5Y3lQNjl5WXg4VlV3b3YyblNEdkZNX2tPRHhBdkl0NWhnSlEwVVl3?oc=5",
+    "thumbnailURL": null
+  },
+  {
+    "id": "0a911ae6-3518-49c6-8b87-f3243d238bb6",
+    "brand": "資生堂",
+    "title": "資生堂：【限定】【SHISEIDO】数量限定キットに「花椿ビスケット」プレゼントも♡伊勢丹新宿店のリフレッシュオープンでお得企画やってるよ～！《11月25日から》 - 東京バーゲンマニア",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FUDEzU1ExOU1DVngzY2RjQ1o1WlJYNTdvQjI2Z1AyRnNBR3J2cEFwaXQ1Uz",
+    "publishedAt": "2026-11-26T08:00:00.000Z",
+    "category": "スキンケア",
+    "sourceType": "website",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FUDEzU1ExOU1DVngzY2RjQ1o1WlJYNTdvQjI2Z1AyRnNBR3J2cEFwaXQ1UzhmTXM1STFsYVcwUWp3MlBGYWZULU1MZHZuTy1EZHRj?oc=5",
+    "thumbnailURL": null
+  },
+  {
+    "id": "8873ab1d-33e6-4e3b-aeed-015b0b0fcb23",
     "brand": "資生堂",
     "title": "資生堂：【発売】資生堂、主力スキンケア２シリーズに新製品、２０２７年１月と３月に発売 - https://kabu-ir.com/",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Pa09acTdNTXFwS3RMbUFvY0ZyRlpWTXlYSm1nc09HcGJEU29IYjdQQmM5T0",
@@ -231,7 +286,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "c4c80c8e-a604-4954-bcfe-c5cdd0114d86",
+    "id": "4ea7961a-698f-49eb-b421-b3da3665f5a6",
     "brand": "資生堂",
     "title": "資生堂：2万個の毛穴までうるおう喜び。アルティミューン マイクロテンション エッセンスクリーム新登場 - 資生堂 企業情報",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5hbU5qU243dk0xNDVNdGtWeG9xcWtlSzFodFZBZm9WYWVYUFFURTRyT0FlaVlDSDU0T08tN3NFVnhxSXNmZWUzbTY2SDFTbGttYkVCSDNWY2E2eVA2bmNfQ1M2NDk4b3o2VDE3RUI5TQ?oc=5\" target=\"_blank\">2万個の毛穴までうるおう喜び。",
@@ -242,7 +297,18 @@
     "thumbnailURL": null
   },
   {
-    "id": "58e8a497-aa1c-4a5e-9eb2-0b2072f1e25b",
+    "id": "33a93d03-7edd-4d41-8eb7-7a3c37a0545c",
+    "brand": "資生堂",
+    "title": "資生堂：【新作】【SHISEIDO】春の新作スキンケア・UV下地4選！ 毛穴、シワをケアして美肌印象へと導く最新技術にも注目 - MAQUIA",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZNnB3blphbVExZ3ZsZkNmcERnZ2M2YnYyT1dqM094dHotbnNVT1NUWG9Pc0",
+    "publishedAt": "2026-11-26T02:00:00.000Z",
+    "category": "スキンケア",
+    "sourceType": "website",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZNnB3blphbVExZ3ZsZkNmcERnZ2M2YnYyT1dqM094dHotbnNVT1NUWG9Pc0tGT2VSM3VCeV9xYXgtUnNHOEFUNF9NRktzTDZfeEx3Q1h3RnVBaTd6R0c3QWRPM0d0UQ?oc=5",
+    "thumbnailURL": null
+  },
+  {
+    "id": "1e5e9069-3283-4436-abb2-2163ca38e6e3",
     "brand": "資生堂",
     "title": "資生堂：【限定】資生堂パーラー 銀座本店の12月限定パフェ、“スノードーム風”苺パフェや花束のような洋梨パフェ - ファッションプレス",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xV1RSSVJPX0ljT3hfakV6RGd3a1luSWFLYzd1VVB3UUFyUXhRMlNWWTNkOU",
@@ -253,7 +319,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "5f9e56af-4351-4173-afd5-b272c4c2c43b",
+    "id": "b5f2e4f5-641b-4870-bd11-4398533b0bfb",
     "brand": "資生堂",
     "title": "資生堂：【限定】【資生堂パーラー 銀座本店サロン・ド・カフェ】煌めきの季節を旬のフルーツで彩る、12月限定パフェやデセールを展開 -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBiZEVrUE1icC05M2d4TVYwdkRpam03TExRRXRZNzdiQWhNdlM0UEFLUGZjYV",
@@ -264,7 +330,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "300e0a51-df3a-407e-a66f-05df8c068dd2",
+    "id": "17a252f2-f447-443e-829f-084bf6b40296",
     "brand": "資生堂",
     "title": "資生堂：【限定】【資生堂パーラー 銀座本店レストラン】2026年の締めくくりを彩る、12月限定コースを展開 -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1mZmxURTEwU0pfQmlONnJINVM2Z3BwYjVsa2pKMG5CSDZ2aUYxZjdvRW9qNV",
@@ -275,7 +341,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "b7265653-d547-4d14-b8b7-9ada45117d3b",
+    "id": "124151f2-999d-4246-85e2-7c194fc0d821",
     "brand": "資生堂",
     "title": "資生堂：【新作】今、注目のクッキー缶は？ 資生堂パーラーの新作クッキー缶「サブレ・オ・フロマージュ」（ELLE） - Yahoo!ニュース",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE51Q2RIMFl0eTlkRmlFcHJyaWVOVXk1ZjdWeXlYaFBGaHNMSFprcWpWQ2FvX0",
@@ -286,7 +352,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "c9f7f2d2-524b-4e65-ae59-f43d63297b3b",
+    "id": "1ac128dd-709b-4f6b-a61c-6ec8690c3c8d",
     "brand": "資生堂",
     "title": "資生堂：【新作】今、注目のクッキー缶は？ 資生堂パーラーの新作クッキー缶「サブレ・オ・フロマージュ」 (ELLE) - Yahoo!ニュース",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNWU9icFNJb1loakhiWDE4MXpBQVRyZDhPT2x5LXk1LTFJVUF4T3ZNWW11U1",
@@ -297,7 +363,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "28ec796b-c05d-4b5a-a4d2-0b5722bc5456",
+    "id": "4c7cf0e9-ffc5-469a-be52-fb438b2931f0",
     "brand": "資生堂",
     "title": "資生堂：【発売】【限定】資生堂パーラー、新春を祝う「ニューイヤーズスイーツ」発売～新年の華やぎを映した“紅白椿”の限定デザイン -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE4wdU1jOVk5MExLU2ZEN3kyWnEzOVVMelU4ZktNOWJYdFI5MjJYczlZVHlVdH",
@@ -308,7 +374,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "fd36340e-8ffa-46e5-8e86-6e00c1723960",
+    "id": "2a5f4a9b-af78-47ad-9ffe-37d72b08c017",
     "brand": "花王",
     "title": "花王：【est】きっかけは花王最先端の皮脂RNA研究。「エスト ジェノリュクス クリーム」が「MAQUIAベストコスメ2026下半期」ベスト・スキンケア大賞を受賞 -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE52dUZEbzZhVmJ0SkVIVUMtVThDODV0UF91MFptX09oNFRBXzYxcWN3OV9MeDV4Q1lFVmEzV0ZLQzRhRlRxdFFGSktlVDdDLVBfMEdiZzgwMS1xOHlLM2k3SjhSQkxpa1h5bkE?oc=5\" target=\"_blank\">【est】きっかけは花王最先端の皮脂RNA研究。",
@@ -319,7 +385,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "8b5fd535-1912-4aea-861e-5fd888a3e7e2",
+    "id": "48423231-7a63-4d9d-9ea5-6911607748e2",
     "brand": "カネボウ",
     "title": "カネボウ：【発売】【限定】KATEから、雪や星が舞うスノードームをイメージしたホリデーシーズン限定コレクションが登場。幻想的なきらめきをまとったアイシャドウ＆リップを発売。 -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5jVlBDcUFQWjRiQlZuZkFyUFY4VFBYaW4yVU9tbGVFVVNVRG4zSFdJb1A5Q0VZU1hZNmo3U0M4VVE4dmdjWDB6R0xucUdXLWMxVXpENFpybVczNW1XZEdualJpTENNSkpfc2c?oc=5\" target=\"_blank\">KATEから、雪や星が舞うスノードームをイメージしたホリデーシーズン限定コレクションが登場。",
@@ -330,7 +396,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "a2c3afe8-6d84-4876-9881-e74422aabb38",
+    "id": "a014aaae-6274-4ce4-8232-b776f76ddf7b",
     "brand": "資生堂",
     "title": "資生堂：【発売】【新作】【この秋冬発売の新作スキンケア&ヘアケア8選】資生堂のマルチオイルやリファブラシなど、最新のアイテムをチェック！ - BAILA（バイラ）",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IcENYdV9SSF9xeFc1ak1qVEhpV29DTG5JVG92ZlZxLUpEcnJJSUNncVhtSU",
@@ -341,7 +407,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "74176bc4-8f8b-44ae-a892-e62665c9023d",
+    "id": "9580b566-31d1-4753-a331-6f64e04c1dc6",
     "brand": "KOSÉ",
     "title": "KOSÉ：【発売】「ワン バイ コーセー」が10周年記念キットを発売 北川景子出演のスペシャルサイトも公開 - WWDJAPAN",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9heks5bnh5ajVMRkdzYmdzWlJGTVB3bjB6Q0lnTWp6TVZxbkdmeVFlMEVPSU",
@@ -352,7 +418,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "815b1fbc-2518-48a9-8842-af7725119d90",
+    "id": "e486b2ea-525c-4f0c-b138-584ddad24b62",
     "brand": "KOSÉ",
     "title": "KOSÉ：ローション美容液市場で9年連続売上No.1＊1ONE BY KOSÉ「セラムヴェール ディープリペア」 ~北川景子さんのインタビューを掲載した10周年スペシャルサイトがオープン～ | 株式会社コーセーのプレスリリース -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1FbDFZdUZxa1N1YVFmR3VmWUIxem9fSEg4dFBLbUNJQ0RlSHdRYmZhTXhVeE",
@@ -363,18 +429,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "a5bfdf53-bbd0-4c00-9a58-16b0aae637c0",
-    "brand": "KOSÉ",
-    "title": "KOSÉ：【新作】【ワンバイコーセー】新作スキンケアライン「半顔」チャレンジ30days - ｄメニューニュース",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE84Q2xvZGRJOVQzekQtWGNjUFJXenFJRU8yX3dfUnJ3c2gtaWVhaDZXWEoyVW",
-    "publishedAt": "2026-11-12T08:00:00.000Z",
-    "category": "スキンケア",
-    "sourceType": "website",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84Q2xvZGRJOVQzekQtWGNjUFJXenFJRU8yX3dfUnJ3c2gtaWVhaDZXWEoyVWkwVTk5QlI1Y2NYbnJkZkNrWjI1djA2dF9yNEZUZFNrUWVzcFphaEZsRTBaUWduQm9Xb3l2YWdVQTZaWdIBdEFVX3lxTE1SMmZhdl93Sk5INnJfVkFRTHQxbnFjWkJTTjRhd25NVDZ4NEF5VHY0My03S1l1TWtwUnJvOU9mSHQyWkdpZjJZTXlmck5kRlowV2lvS2YtNXZVa2FKNjRjSHJPZ2VmcFl3bW8xRUtzVldNWXlF?oc=5",
-    "thumbnailURL": null
-  },
-  {
-    "id": "cab78481-4e57-443e-baa8-e7c3bcfdc0c4",
+    "id": "8c2cb94a-7a98-4778-b4b6-88dca0452f1e",
     "brand": "カネボウ",
     "title": "カネボウ：【新作】「カネボウ」から“動的ラスティング”を叶える新作ファンデ - Fashionsnap.com",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1PNFZxN1huajBPV3dBRDkyMzA3S3o1aC1GNnpMeEdOaHVHSUZSekZ6eE1kcl",
@@ -385,7 +440,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "d06018df-f33c-4374-8f38-d5e071c2512b",
+    "id": "513a1b8d-96d2-4f01-a03f-5127cf672a6d",
     "brand": "資生堂",
     "title": "資生堂：【限定】資生堂パーラー「ラ・ガナシュ」の空港限定フレーバーがリニューアル！新デザインとともに、旅の思い出に寄り添う一品へ -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFA4VGNDVjBEX0pjbXpxb3RCdE5vQUVrckpQT0swNWxrZmdRZHM4TlVIeEx5UW",
@@ -396,7 +451,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "f6dfa651-b671-44b1-a7b1-7f239fd0ed80",
+    "id": "923520d1-df72-43f7-b2a7-9349da4080ec",
     "brand": "カネボウ",
     "title": "カネボウ：【新作】夕方のメイク崩れに新発想！塗りたて肌が続くカネボウの新作リキッドファンデーション - 美ST ONLINE",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE42WW9TNVQ4TXMtTV9XOVdxOEwtWmdJTVl1Vjh3bEN3TFJKaWZadWlveWpzWk",
@@ -407,7 +462,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "2a4cbef2-47ba-4da2-8898-f103d4eb7b5b",
+    "id": "a95ba0fd-4493-4250-b959-679b349f87c6",
     "brand": "カネボウ",
     "title": "カネボウ：【発売】[KANEBO] クリーム イン デイII キット リミテッド エディションa［2026年 11月発売］ 発売日 [2026/11/06] - 美的.com",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBibHlRRVA3eEEtS1JVR1dvb1ZrU0Z6UnpHS1pIX3RBclJxaG5FX3J1RFl5MV",
@@ -418,7 +473,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "e7bb4ad4-f702-474a-9747-524226ac4659",
+    "id": "08acc33f-dd91-41d4-a791-7079bdad0632",
     "brand": "花王",
     "title": "花王：【新作】SOFINA iPの人気おすすめ15選！ベスコス受賞から2026 新作まで紹介 - 美的.com",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTE5NRWlDejJIVmgyRm9scUhjdUVfcE43YnpPT1Z5Mzl2Q2FWQk5PWkJJcnpuZU",
@@ -429,7 +484,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "45928c3a-d3ee-46b1-8d0d-67b71a6c2e0d",
+    "id": "2e41aeed-e0db-4384-9904-88aeaba0b9c8",
     "brand": "資生堂",
     "title": "資生堂：【限定】「資生堂パーラー ザ・ハラジュク」聖夜を華やかに彩る特別なクリスマスコースを3日間限定で展開！ -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBtdm5qZXd1bzlUb0lHQ0Z2ZHVkSDM5MmJQWHFYR2lkaHBBSnZHV3d2THRjUT",
@@ -440,7 +495,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "074d2108-0d1e-4440-8ae0-a774be344d5a",
+    "id": "acf1e76e-980f-4767-8a6a-10589942a01a",
     "brand": "資生堂",
     "title": "資生堂：【限定】【まさかの無料】資生堂が\"東京都産グリーン水素\"活用のリップバームを開発。都内のイベント等で3万本限定の配布。 - 東京バーゲンマニア",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mUENGRGM4V2llOFNESjlrWGh1WE9pekFiTm8tTjgtUjhPRUE0bkYwTFhFVGhFMmthYlRHcWNFS0p6ejNHNTk4MHYxV3QxeXRoc0h3?oc=5\" target=\"_blank\">【まさかの無料】資生堂が\"東京都産グリーン水素\"活用のリップバームを開発。",
@@ -451,7 +506,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "42fe3880-09f6-4373-afa9-e4a5f7e030fa",
+    "id": "3b2068af-26ad-4a7f-bf5a-532567e2daa2",
     "brand": "資生堂",
     "title": "資生堂：【限定】「東京銀座資生堂ビル」で、心満たされるひとときを～聖夜を華やかに彩るクリスマス限定メニューを展開！ -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9VZXJSS1hwZGdMYVlNZFp5NTRxRW1wTzNRcS0xYVlaamZaSkJzRDNKS0MtRn",
@@ -462,7 +517,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "0e35428d-0caa-499e-a5bb-716974f7f479",
+    "id": "e902eb92-5062-4c20-9b6e-aa8b7a795228",
     "brand": "カネボウ",
     "title": "カネボウ：【発売】【限定】愛と希望。思いが弾け、輝きがスパークする、その歓びの連鎖。KANEBO 人気の朝・夜クリームに、今だけの特別な限定品11月6日（金）限定発売 | 株式会社カネボウ化粧品のプレスリリース -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1xeDFvbVNCUHJFZGNkNFRhWDdwcXIyRWtBR0o3Tlo1UUtGejc0V2dWQ2VZSk43WVYyRU9VSVRkNGJYOUgzNFQtUGJHNFZoSlVLWHVhOVlySEdrWVRoc19SOEVzV3Nvbm52WEE?oc=5\" target=\"_blank\">愛と希望。",
@@ -473,7 +528,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "f6139cc2-433c-4206-90fe-24880a2144a1",
+    "id": "f0d5e5c9-dd90-49a8-b641-9fd99ff6ef09",
     "brand": "カネボウ",
     "title": "カネボウ：【限定】【KANEBO】2026年クリスマスコフレを開封！実質無料で限定キットが手に入る豪華内容をレビュー - 東京バーゲンマニア",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1USWQ4MjlaUExyeEswa3lxU1ppMjlKUkNyUmZGVjlVd3dTRG9aeExlSkQ3WT",
@@ -484,18 +539,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "c57fda3d-06ba-454d-9547-312c3c566416",
-    "brand": "資生堂",
-    "title": "資生堂：【限定】「資生堂パーラー サロン・ド・カフェ ラゾーナ川崎店」、深まる秋のフルーツを贅沢に楽しむ、限定メニューを展開！ -  TIMES",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1wN2lQQzczR0xnLVI5Wk1GbS13LVhLVGF5V0lEWjkwNHhHZld0NldNaUV3Zn",
-    "publishedAt": "2026-10-29T07:00:00.000Z",
-    "category": "スキンケア",
-    "sourceType": "website",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wN2lQQzczR0xnLVI5Wk1GbS13LVhLVGF5V0lEWjkwNHhHZld0NldNaUV3ZnRVS2xpZThGLXNuR1BtZjVKOEwwdEtDUlRFU2dNc0V3dElOZ1RWOTRHLW5ZUGo5LXpKMWVMM2c?oc=5",
-    "thumbnailURL": null
-  },
-  {
-    "id": "04885309-59e2-4f58-b42b-9e6449e889d2",
+    "id": "01935f18-e9ff-462b-821a-2f075ea8f42c",
     "brand": "資生堂",
     "title": "資生堂：【限定】「資生堂パーラー 銀座本店サロン・ド・カフェ」深まる秋のフルーツを使った、限定パフェやデセールを展開 -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5KYkRGWGhrMnVQMzM5eU9iaUIxallvM3kwbVA5RXFHbGdDbk15SEJuNVU0M1",
@@ -506,7 +550,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "5601a59c-10e3-4f80-bdf2-bc2fe00bc03d",
+    "id": "e1efd32d-d52c-4338-9e05-02d6c4d70da1",
     "brand": "カネボウ",
     "title": "カネボウ：【発売】【新作】KANEBOからセミツヤ肌続く動的ラスティングファンデが発売！ 明るさを仕込むリップハイライターや新色ルージュも【春新色コスメ2027】 - MAQUIA",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aWWJHZG5Cd3lwN3NRNjhBeURfb254MDJ4S2NSM3RDUDBuN0lRdEZZa0pNZl",
@@ -517,7 +561,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "2b8f11ff-cc4d-4785-9d43-ec4c1ea112af",
+    "id": "1e5d2c22-78cb-4d6a-af6c-29ab9a458d89",
     "brand": "カネボウ",
     "title": "カネボウ：【発売】「動的ラスティング」の「カネボウ オールデイ ウェア」を発売 - Kao",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5lSHU4YXh2TEMtdjlDeXJtX05oUkIwNUQzcUQxTXlXR1hmd1lqV3dxNTJZa0",
@@ -528,18 +572,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "0811c4e8-86ff-43b2-98e1-d1bc8c411b97",
-    "brand": "資生堂",
-    "title": "資生堂：【限定】「資生堂パーラー 銀座本店レストラン」、北海道の旬の恵みを堪能する、11月限定コースを展開 -  TIMES",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBKOUR5a2F0WUw2dUd2WDc2aW81N0JHb1pCNm1MLXhmTi1hbW1nVWJvRDJnRD",
-    "publishedAt": "2026-10-26T07:00:00.000Z",
-    "category": "スキンケア",
-    "sourceType": "website",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKOUR5a2F0WUw2dUd2WDc2aW81N0JHb1pCNm1MLXhmTi1hbW1nVWJvRDJnRDBld29aVkJTT0c1TDBSd1UtWjIyQXBEb3NMLTZYU1ljRnY3NVFnRHVpVjF6bVJGRE8xUzA2NkE?oc=5",
-    "thumbnailURL": null
-  },
-  {
-    "id": "bc9ccaf2-5f8c-4125-83d0-99c4676374ed",
+    "id": "6a882151-5a5d-49e5-a110-6a60f0d6d3f9",
     "brand": "資生堂",
     "title": "資生堂：【限定】資生堂パーラーの「チーズケーキ」から、この冬だけの3種の詰め合わせが数量限定で登場！ -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5qSDhxSHNSclRDRmQ0Q25SNmVqWWkwQ1VtWWJjYnIxWTRiWjdDa1czQkczTH",
@@ -550,7 +583,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "653ed27a-217d-4fe7-8f8e-f392f29c824c",
+    "id": "f3935f4d-fa7e-473c-bd7c-33db22029015",
     "brand": "カネボウ",
     "title": "カネボウ：【限定】【KANEBO（カネボウ）】バズリップに限定色＆復刻色が登場！ 名品クリームの豪華ホリデーキットも見逃せない - BAILA（バイラ）",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Zc2d3T0NyX2JTYkx4aUhHRG91WkpQLWNUSTNHbWNiMjlfOVF1YzJOVktwNn",
@@ -561,7 +594,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "5d09393c-f97d-440f-9599-aa293eda7267",
+    "id": "b3b492bb-129f-4346-9429-adb4d381aef7",
     "brand": "資生堂",
     "title": "資生堂：【新作】資生堂ギャラリーにて「今はいつのことか―小村雪岱と玉山拓郎」展が開催。玉山の新作インスタレーションと小村の作品が時代を超えて響きあう - Tokyo Art Beat",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPOW55eVBYWElWUXZmYTRsUklaaUloNlJEMXNKZ0FDaXZaSngwSVd6UWtIdEZ2cXlEcTVUblNhVG9rNkxpaGJZbG5xdm05T1ZJYWZVbnYxQmRjTnI5Q203RVJ6NlZjdmJSWmlHMU5fMFR3YTZsYms4TnY2M3NIWkRlMG9nQXNhNjNoUjFhaDhXZU1mZzFfbXhvY041eDBDTnFSbGxraA?oc=5\" target=\"_blank\">資生堂ギャラリーにて「今はいつのことか―小村雪岱と玉山拓郎」展が開催。",
@@ -572,7 +605,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "b8ed6e98-ad93-420b-b275-a59ca8f062eb",
+    "id": "f41c41c0-d5ac-4d0d-9a3a-b8f2cb85c131",
     "brand": "資生堂",
     "title": "資生堂：【限定】資生堂パーラー 銀座本店ショップ、限定クリスマスケーキ3種 - 銀座経済新聞",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWUnN4VVRBLUtHME9Ralg1cG1tXzlodC1CZmNyWGZPR3RjQTZXY0ZFUDBReG",
@@ -583,7 +616,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "c0a9cbc4-5c7d-4502-9b59-55785599dd98",
+    "id": "fccb5859-f588-47f5-959b-4e4c0981e751",
     "brand": "カネボウ",
     "title": "カネボウ：【KANEBO】のダスティレッドで自然な血色感をまとう - VOCE",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE80eGExVURaN052bm9pSldicFhJOHlGTS1GSjMtSGxrdnkzSHBnakQ2SnBlZz",
@@ -594,7 +627,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "e79c4bb4-dede-4572-988a-f2b09ae0da41",
+    "id": "9f263e8c-f02d-4d5c-a545-7642f4b5e3f5",
     "brand": "カネボウ",
     "title": "カネボウ：【発売】【新作】【10月発売の新作メイクコスメ&フレグランス7選】カネボウのリップなど秋メイクを彩る新作コスメに注目！ - BAILA（バイラ）",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LRkdWYWpvZlpjM1RyQTZUZ3BkZWt2QnE3Rmt5YkRNZ2pUSUNONm42MXpFTl",
@@ -605,7 +638,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "771f0c1f-82a0-44ed-b77e-88ccffffc6e1",
+    "id": "38a5a474-5787-45a5-a577-76c90244d4e6",
     "brand": "資生堂",
     "title": "資生堂：【新作】え、テカってない！ SHISEIDO MENの新作セラムは、昼からベタつく産油肌を救う「あぶらとり美容液」 - MEN'S NON-NO WEB",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5aSERIM09ENC1QUlFQU3dYZkFxRFY5cWFZVU1jbTZfYXppMkN1LXF1ZnZXQl",
@@ -616,7 +649,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "c8ed18ac-d56c-4fb9-b4e3-9a483994167a",
+    "id": "e63c381d-332a-4d73-8d89-960b0f597cf7",
     "brand": "資生堂",
     "title": "資生堂：【新作】【週刊粧業】資生堂ジャパン、生活者の「なぜ」を起点に新商品を開発｜PDF版 ダウンロード販売 - 週刊粧業オンライン",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwcVkzYXY5THJKRnRvNGxhU3Q1QlV3OGVxRzB5OXktc1EtWFA5dGg2QVNHU3",
@@ -627,7 +660,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "95c9846d-015c-4105-9a08-77b8a98634f8",
+    "id": "3b5088c2-a697-4ab0-bac3-1d1e62fc81f6",
     "brand": "カネボウ",
     "title": "カネボウ：【限定】愛と希望。思いが弾け、輝きがスパークする。KANEBOの人気メイクアイテムが、今だけの限定ラインナップで登場！ - オズモール",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjV3BJT1V4Ri16MWhOekRnYmo5UnZOOU8xcFppMkkySnFmaHRORXFIMExHb1FzVnZPbVdkZVFSS3RKTkZkbnVMclFJQzdKU1VpdUVGTU5kS0RtQQ?oc=5\" target=\"_blank\">愛と希望。",
@@ -638,7 +671,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "b0b1e0d0-0a57-40da-b8a2-230d79489be9",
+    "id": "4a38ac21-2c0e-4af0-bdef-5894b0e5cd9e",
     "brand": "資生堂",
     "title": "資生堂：【発売】【限定】資生堂パーラー、“包む・贈る”想いを込めた「オリジナルニットバッグセット」を10月1日より数量限定発売 - BAILA（バイラ）",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JelViMHNfUGh1bkR4bGw2RHk4Q3Y2eUhzdW1xWG85WC1aX1BhalJiUEpsdz",
@@ -649,7 +682,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "c5f29005-fd3f-483c-8c7c-11555c3e6400",
+    "id": "53899a0b-b19e-4985-b040-9ee0210ca8f3",
     "brand": "カネボウ",
     "title": "カネボウ：【限定】【KANEBO（カネボウ）】人気メイクアイテムが今だけの限定ラインナップで！ 心ときめく限定色＆復刻色が登場 - BAILA（バイラ）",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VYzlzdEptWHZfbDM4Z0tSVnM1Y1A5ZHlLMnpOVkVJTERtY09MLXhiS0ozX1",
@@ -660,7 +693,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "7bf1db7a-461e-445c-aa4b-44a7e234c230",
+    "id": "3d21788e-d61d-476a-85f5-49e02b89942f",
     "brand": "資生堂",
     "title": "資生堂：【発売】【限定】資生堂パーラーが贈る特別なホリデーシーズン！2026年クリスマス限定スイーツ発売 - CLASSY.[クラッシィ]",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE81dENvaVZNMV9CZTQ0ZVpSNWEyUEoyZzYzeDFQWHlxODVUaXNRRTR5cVRRNU",
@@ -671,7 +704,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "497bac06-fb30-4f25-9016-7a97e341916e",
+    "id": "cba0aaf3-19bc-4df3-b954-f1b86aa14899",
     "brand": "資生堂",
     "title": "資生堂：【発売】【限定】資生堂パーラーが贈る特別なホリデーシーズン！2026年クリスマス限定スイーツ発売 -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1DaGQwbmlQQ1RTUWtQbkxoVXgxM3lqa01rWHU2dzRjbEpjNUNoSkhvVC13Ym",
@@ -682,18 +715,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "133065c3-40cb-4da5-bfa2-ba2e0951c690",
-    "brand": "資生堂",
-    "title": "資生堂：【発売】【限定】SHISEIDO アルティミューンのマルチトリートメントオイル復刻発売。美容液成分を行き渡らせ、ハリのあるつや肌へ導くマルチトリートメントオイル。～2026年11月1日（日）数量限定発売～ -  TIMES",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWk51eXBvVmxFN0pqRi1oNVJRMHVobEF1dXRSNjVYTEVGMDY2VFhzdGF5N1VDVjQtVmhYeVhQeG1OQm1xRnhpa21ZZ0kwdDNGQjFpanQ3MVZTYV9TMmc0MXVKaGc0UnV5aGc?oc=5\" target=\"_blank\">SHISEIDO アルティミューンのマルチトリートメントオイル復刻発売。",
-    "publishedAt": "2026-10-01T07:00:00.000Z",
-    "category": "スキンケア",
-    "sourceType": "website",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWk51eXBvVmxFN0pqRi1oNVJRMHVobEF1dXRSNjVYTEVGMDY2VFhzdGF5N1VDVjQtVmhYeVhQeG1OQm1xRnhpa21ZZ0kwdDNGQjFpanQ3MVZTYV9TMmc0MXVKaGc0UnV5aGc?oc=5",
-    "thumbnailURL": null
-  },
-  {
-    "id": "a6b81b00-f418-4604-92b6-4fbe0ac504b3",
+    "id": "70a8f74b-a458-41cf-bdce-1bf9893179eb",
     "brand": "資生堂",
     "title": "資生堂：【限定】【限定パフェも登場】「資生堂パーラー 銀座本店サロン・ド・カフェ」で旬のフルーツを味わうメニューが10月からスタート - 朝日新聞",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzV05FV0U4T0dwNzl0eGNBY25Pa1JaVTdiZWlwQ05PX1ZBekdydk9xanRrYm",
@@ -704,7 +726,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "d05985f5-3993-4856-a08c-adaa386a0c89",
+    "id": "634c276b-dc97-4b6e-b929-96e79402d35f",
     "brand": "KOSÉ",
     "title": "KOSÉ：【発売】【限定】～ぎゅっとハグして つけたて発色離さない～『up2me(アップトゥーミー)』「hug(ハグ) my(マイ) Lip(リップ)」“Berry SuiteRoom”10月21日より数量限定で順次発売 -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1HZ1FSSEgyUVB5aUdHRTEyWjNHbDUxZlA0OWNjUk9yb1VwVHpkRjU4TmlXNU",
@@ -715,7 +737,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "4931c8ab-e9c3-4a28-bdfd-819a6417552f",
+    "id": "f9e553c2-8362-43c7-8570-78f96dc5dd82",
     "brand": "カネボウ",
     "title": "カネボウ：【新作】【限定】【最新】『KANEBO(カネボウ)』2026年限定新色「ルージュスターヴァイブラント」をコスメマニア美容家・立花ゆうりが全部お試し！ - BAILA（バイラ）",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iSXhHS1lnY1A4N2J0MnVNRUx2WkVVTEk1MFFsMERTUWh2NmVDRXIxaDUwR3",
@@ -726,7 +748,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "a899dbc7-cbf2-4247-a410-906af119aab5",
+    "id": "5e7fdb61-0d2e-458e-aa49-4136f053a531",
     "brand": "カネボウ",
     "title": "カネボウ化粧品「メディア」が6年ぶりに“デパコス並み”のファンデを刷新 - WWDJAPAN",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGT0FwbFFYd0lLU014MExaSzU0c2JCd3ZhWUxFdVpQb2xhQVVFYjNoRHlNeF",
@@ -737,7 +759,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "d4ab2018-3753-4366-86b7-6580980a4924",
+    "id": "b3032a90-e98b-4ab3-a21d-39ba34c48723",
     "brand": "資生堂",
     "title": "資生堂：【限定】「資生堂パーラー 銀座本店サロン・ド・カフェ」実りの秋を旬のフルーツで贅沢に味わう、限定パフェやデセールを展開 -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1LVWp0Y3FSaUpLVFhOZUU2d29zVTQwQzhkb0Z0QzM1QkwwT3hxcHBSaXFTTG",
@@ -748,18 +770,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "c16f57c7-4524-4e6a-a615-10e196dced9b",
-    "brand": "資生堂",
-    "title": "資生堂：【限定】秋の味覚を彩る10月限定コース！資生堂パーラー 銀座本店レストラン「シェフのおすすめコース」10月 - Dtimes",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE5MbVJFWHhsTDdQNHU4c2RoN1J5OWh2amc2X0M2U0U5V1BEdFp4OEVBUkd6N0",
-    "publishedAt": "2026-09-25T07:00:00.000Z",
-    "category": "スキンケア",
-    "sourceType": "website",
-    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5MbVJFWHhsTDdQNHU4c2RoN1J5OWh2amc2X0M2U0U5V1BEdFp4OEVBUkd6N0phamFObFk0T2V6UkcwTk85Wnc?oc=5",
-    "thumbnailURL": null
-  },
-  {
-    "id": "887ff89a-d3ac-4041-a4ad-d250675ddfab",
+    "id": "5ebab321-cd68-4ad3-8d5c-92cda02a0ea2",
     "brand": "資生堂",
     "title": "資生堂：【発売】【新作】「SHISEIDO」がフレグランスシリーズから新作を発売 ウッディフローラルの香り - Fashionsnap.com",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9JOEhDaU9XZG5OajBIM0xQVUhBblVhRjVIM0M3M05zYi0xc3EwWDNKOU1HV2",
@@ -770,7 +781,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "072785a5-3def-4f23-baa0-3ed421c8a7e6",
+    "id": "eba9f098-c1ac-4bf1-8657-5ebcc33a20f0",
     "brand": "資生堂",
     "title": "資生堂：【発売】【限定】資生堂パーラー「オリジナルニットバッグセット」や「花椿ビスケット」限定缶を発売 - 食品産業新聞社ニュースWEB",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE44cTBHSkxtRFM4T1o2dk50bDVpN3VDVkF4ZGdHblhxdkplUGtUY2Z2Zk8wdG",
@@ -781,7 +792,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "9b8117a1-80b6-4031-8c30-3fc93298435a",
+    "id": "b8879eb9-f23f-409f-80d5-2ba9a6932c85",
     "brand": "資生堂",
     "title": "資生堂：【限定】【速報！クリスマスコフレ2026】「SHISEIDO」ホリデーは“TOMO KOIZUMI”と豪華コラボレーション！『ラッフルクチュール』デザインの限定アイテム登場 - ecious.jp",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vS09qaDA4THYydFF2aG5RbnU3UnduSVJDRlp2TnJKdnRqRVJIS09fQVpxTj",
@@ -792,7 +803,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "39e7377f-de02-4dd9-8875-9d628dd4b57b",
+    "id": "ec5856e8-36d8-407c-98d2-4bffd8831975",
     "brand": "資生堂",
     "title": "資生堂：SHISEIDOフレグランス「GINZA」より、儚くミステリアスな美しさを表現した新製品登場 - 資生堂 企業情報",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5sQ3RDVzh5NW5vOUk0UTJPVUpqUEJMS0NOdWxOOG5qQU80MnNmeWlaOXlDUH",
@@ -803,7 +814,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "99d932b3-07d4-4e51-97c7-9f63565d013f",
+    "id": "89389bcf-a85c-48a6-ae4e-1abd707d0002",
     "brand": "資生堂",
     "title": "資生堂：【新製品】エリクシールからエイジングケアが叶う、高保湿「マスク級化粧水」誕生 資生堂 - 薬事日報",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wVXJjSkdVYUJWQkF4V2ZoMkF2UGdBdXI4Q3BJeGxwazdaamoyWUx0NUdueV",
@@ -814,7 +825,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "14e186f2-5e72-429d-8ad4-d38a11293154",
+    "id": "dce2f561-8e4f-44ca-984d-cccf4c414ee5",
     "brand": "カネボウ",
     "title": "カネボウ：【限定】90周年を迎えるカネボウ化粧品と、京都最古の神社の一つ「下鴨神社」、鏡絵馬で有名な「河合神社」が紡ぐ“美麗の日”。60名様限定で未来の自分にときめく『美麗体験』を11月28日(土)に開催 -  TIMES",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFB3ZFhvalVmUTVjeEtocGh0Rld3V1JQOURKbS16R0lPUkNkZmJuZTBBYks5YXJYUUdmbHhQbG1adEE0dTFwRTBKOThOOVVBX2VZd2U5ZlljNll2OHdDVXU3ekpZOXNYVmcxMHc?oc=5\" target=\"_blank\">90周年を迎えるカネボウ化粧品と、京都最古の神社の一つ「下鴨神社」、鏡絵馬で有名な「河合神社」が紡ぐ“美麗の日”。",
@@ -825,7 +836,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "3aa221c9-40fd-43f3-b899-dfe0593f9681",
+    "id": "ba871e39-7038-45d7-8c79-d398b854fd0a",
     "brand": "カネボウ",
     "title": "カネボウ：【発売】【限定】【KANEBOのホリデー限定コスメ2026】メイク・スキンケアの豪華二本立て！人気クリームもコフレで登場。10／9＆11／6発売 - VOCE",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTFB0bmpJSnJ6T3BkUWd4aEpFeFRMaUZkczhQNFd4WXVEWm55bm5lS3dQbFdESWdNRjg3RGNDQTZzQmZxdmhmWFE?oc=5\" target=\"_blank\">【KANEBOのホリデー限定コスメ2026】メイク・スキンケアの豪華二本立て！人気クリームもコフレで登場。",
@@ -836,7 +847,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "a047b764-8c6b-474d-a3c4-22dbcc865b16",
+    "id": "a502b5a1-fb8d-4b11-b097-08b191a1e090",
     "brand": "カネボウ",
     "title": "カネボウ：美容液コンシーラー「カネボウ デザイニングカラーリクイド」の人気色が復刻！【マキアエディターズの「オッス！推しコス」】 - MAQUIA",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ueHU3WWF3eXlqeTRkdEdJWEl1WlZFMnFIaGhKOVFvY0k1WWRCaFIyNEJyNm",
@@ -847,7 +858,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "d70cd33b-7e7b-4feb-b285-d1601a4919a4",
+    "id": "8cdd58c9-22b2-4bee-89fd-1a8b7ddba4c9",
     "brand": "カネボウ",
     "title": "カネボウ：【発売】【新作】【この秋発売の新作スキンケア&ヘアケア9選】カネボウの乳液やエストのクリームなど、乾燥が気になる季節に取り入れたい注目アイテムをチェック！ - BAILA（バイラ）",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zQU9NajN6R1U0VjA5T25CVUtoYnFyRThmbU1EcjNHaDZiQkxIVTlEVl9YX1",
@@ -858,7 +869,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "6b191d11-1f53-45f8-b86f-a634b6c651fe",
+    "id": "1cb49415-fddb-4861-8795-a76042de1961",
     "brand": "資生堂",
     "title": "資生堂：【限定】資生堂パーラー「花椿ビスケット」“淡いペールパープル”カラーの限定缶、素朴でやさしい味わい - ファッションプレス",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE42emZ3LVlrRGM3MFlFMkRCM1JXb3BKcVJjTm42dXRUZkJfcU5sc1U2R2RSYm",
@@ -869,18 +880,7 @@
     "thumbnailURL": null
   },
   {
-    "id": "811f2164-c75d-4610-9ca1-1ec68266eb99",
-    "brand": "資生堂",
-    "title": "資生堂：【発売】【限定】「花椿ビスケット」から気品あふれるペールパープルの限定缶、2026年10月1日（木）数量限定発売 -  TIMES",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBabzlFd0R3anNkLVZ3QkdzRjVkYmJ5X0dYdXRnUkp1QXc3dzR0RUxLazVQMG",
-    "publishedAt": "2026-09-14T07:00:00.000Z",
-    "category": "スキンケア",
-    "sourceType": "website",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBabzlFd0R3anNkLVZ3QkdzRjVkYmJ5X0dYdXRnUkp1QXc3dzR0RUxLazVQMGFlQzlQYzBtZ1RnZy1Hc0xZSGd0Rm9hT0o3eFktUjZYbEdka0dKSGhtQTYtOTd5UExqTGszcFE?oc=5",
-    "thumbnailURL": null
-  },
-  {
-    "id": "7c80edd9-5fc5-4e86-a9a0-8fb6c24a9147",
+    "id": "eb596b84-53e9-459d-9085-c857006fb44c",
     "brand": "カネボウ",
     "title": "カネボウ：愛と希望を込めた思いが弾け、輝きがスパークする！「KANEBO HOLIDAY MAKEUP COLLECTION」 - Dtimes",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE45VUNfYUNfcGZhVS1EckVHVXBPZzFuT3VEcm0zdGtsOFN5VXRUV2NRTWo4eX",
